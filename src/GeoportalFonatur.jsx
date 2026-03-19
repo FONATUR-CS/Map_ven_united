@@ -23,8 +23,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 // Import new modules
 import { Header } from './components/Header';
 import { PanoramaViewer } from './components/PanoramaViewer';
-import { DEFAULT_IMAGES, getLandUseLabel, TILE_LAYERS, TRANSLATIONS } from './constants';
-import { getLotImages } from './data/manifests/lotImagesManifest';
+import { getLandUseLabel, TILE_LAYERS, TRANSLATIONS } from './constants';
+import { getLotImages, normalizeLotId } from './data/manifests/lotImagesManifest';
 import { useExchangeRates } from './hooks/useExchangeRates';
 import { getSuggestedFilters, useLotFilters } from './hooks/useLotFilters';
 import {
@@ -133,9 +133,8 @@ const GeoportalFonatur = () => {
 
   // ===== LOT-SPECIFIC IMAGES =====
   const lotImages = useMemo(() => {
-    if (!selectedLot) return DEFAULT_IMAGES;
-    const images = getLotImages(selectedLot);
-    return images.length > 0 ? images : DEFAULT_IMAGES;
+    if (!selectedLot) return [];
+    return getLotImages(selectedLot);
   }, [selectedLot]);
 
   // ===== LOT LAND USE DESCRIPTION =====
@@ -154,9 +153,9 @@ const GeoportalFonatur = () => {
         return vClave === normalizedClave;
       });
       return ventaData ? ventaData['Descripción Uso de Suelo'] : null;
-    } else if (selectedLot.source === 'convenciones') {
+    } else if (selectedLot.source === 'eventos' || selectedLot.source === 'convenciones') {
       const mapping = lotesDescUsoSueloMapping[clave] || lotesDescUsoSueloMapping[normalizedClave];
-      return mapping ? mapping[lang] : null;
+      return mapping ? mapping[lang.toUpperCase()] : null;
     } else {
       // Inversiones
       const dataSource = lang === 'EN' ? fichaLotesDataEn : fichaLotesData;
@@ -179,6 +178,14 @@ const GeoportalFonatur = () => {
       return vClave === normalizedClave;
     });
   }, [selectedLot]);
+
+  // ===== PANORAMA AVAILABILITY =====
+  const hasPanorama = useMemo(() => {
+    if (!selectedLot) return false;
+    const normalizedClave = normalizeLotId(selectedLot);
+    return !!panoramaManifest[normalizedClave];
+  }, [selectedLot]);
+
 
   // ===== CAROUSEL AUTO-PLAY =====
   useEffect(() => {
@@ -716,20 +723,18 @@ const GeoportalFonatur = () => {
       return;
     }
 
-    const normalizedClave = clave.replace(/Ø/g, '_');
+    const normalizedClave = normalizeLotId(selectedLot);
     const manifestEntry = panoramaManifest[normalizedClave];
 
     if (manifestEntry) {
-      const normalizedDesarrollo = desarrollo.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
       const cdnBase =
-        'https://cdn-fonatur-bddmcafqc9csawfh.a01.azurefd.net/portafolio/Travel_LA/public';
-      const rawUrl = `${cdnBase}/panoramas/${encodeURIComponent(normalizedDesarrollo)}/${encodeURIComponent(
-        normalizedClave
-      )}/${encodeURIComponent(manifestEntry)}`;
+        'https://cdn-fonatur-bddmcafqc9csawfh.a01.azurefd.net/portafolio/Travel_LA/public/panoramas';
+      const rawUrl = `${cdnBase}/${encodeURIComponent(manifestEntry.folder)}/${encodeURIComponent(
+        manifestEntry.id
+      )}/${encodeURIComponent(manifestEntry.image)}`;
 
       console.log('DEBUG View:', {
         desarrollo,
-        normalizedDesarrollo,
         clave,
         normalizedClave,
         manifestEntry,
@@ -755,9 +760,7 @@ const GeoportalFonatur = () => {
 
   // Helper to determine if current lot uses aerial view
   const isAerialViewLot = () => {
-    const clave = selectedLot?.properties.clave || selectedLot?.properties.CLAVE_GNPI;
-    if (!clave) return false;
-    const normalizedClave = clave.replace(/Ø/g, '_');
+    const normalizedClave = normalizeLotId(selectedLot);
     return AERIAL_VIEW_LOTS.includes(normalizedClave);
   };
 
@@ -1096,11 +1099,6 @@ const GeoportalFonatur = () => {
                       >
                         {item.properties.estatus}
                       </span>
-                      {item.source === 'ventas' && (
-                        <span className="text-[9px] font-bold px-2 py-0.5 uppercase tracking-wider border border-amber-200 text-amber-600 bg-amber-50 rounded-full">
-                          En Venta
-                        </span>
-                      )}
                     </div>
                   </div>
 
@@ -1389,7 +1387,7 @@ const GeoportalFonatur = () => {
                   {t.label_use}
                 </p>
                 <p className="text-slate-700 text-sm font-semibold capitalize">
-                  {getLandUseLabel(selectedLot.properties.uso_suelo, lang)}
+                  {getLandUseLabel(selectedLot.properties.uso_suelo || selectedLot.properties.Descripci_, lang)}
                 </p>
               </div>
               <div className="p-4 bg-slate-50/50 rounded-2xl border border-slate-100 hover:border-[#d4a855]/30 transition-colors">
@@ -1438,24 +1436,11 @@ const GeoportalFonatur = () => {
                       </span>
                     </div>
                   )}
-                  {selectedLot?.properties?.clave_uso && (
-                    <div className="flex items-center gap-2 px-4 py-2 bg-amber-50 border border-amber-100 rounded-2xl">
-                      <span className="text-[9px] font-bold uppercase tracking-widest text-amber-500">
-                        Clave uso
-                      </span>
-                      <span className="text-xs font-semibold text-slate-700">
-                        {selectedLot.properties.clave_uso}
-                      </span>
-                      <span className="ml-auto text-[9px] font-bold uppercase tracking-widest text-amber-400 border border-amber-200 rounded-full px-2 py-0.5">
-                        En Venta
-                      </span>
-                    </div>
-                  )}
                 </div>
               )}
 
-              {/* 360 View / Aerial View button — only for non-ventas lots */}
-              {selectedLot?.source !== 'ventas' && (
+              {/* 360 View / Aerial View button — only for lots with panorama entry */}
+              {hasPanorama && (
                 <button
                   onClick={handleViewButton}
                   className="w-full bg-[#022f2a] hover:bg-[#004d40] text-white py-3 sm:py-3.5 md:py-4 rounded-full text-[10px] sm:text-xs font-bold tracking-widest uppercase shadow-lg shadow-[#022f2a]/20 transition-all flex items-center justify-center gap-2"

@@ -2,11 +2,7 @@
 // Centralized constants for the Geoportal application
 
 // Default carousel images
-export const DEFAULT_IMAGES = [
-  'https://cdn-fonatur-bddmcafqc9csawfh.a01.azurefd.net/portafolio/Travel_LA/public/Huatulco/MiradorCha/Lt1/vlcsnap-2025-12-09-11h18m35s558.png',
-  'https://cdn-fonatur-bddmcafqc9csawfh.a01.azurefd.net/portafolio/Travel_LA/public/Huatulco/MiradorCha/Lt1/vlcsnap-2025-12-09-11h18m46s801.png',
-  'https://cdn-fonatur-bddmcafqc9csawfh.a01.azurefd.net/portafolio/Travel_LA/public/Huatulco/MiradorCha/Lt1/vlcsnap-2025-12-09-11h19m02s530.png',
-];
+export const DEFAULT_IMAGES = [];
 
 // Map tile layer configurations
 export const TILE_LAYERS = {

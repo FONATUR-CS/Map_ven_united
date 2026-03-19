@@ -1,63 +1,272 @@
 {
-  "05_03_C_1_4-1__": "DJI_0964.JPG",
-  "05_05_MCH_1_1A__": "DJI_0949.JPG",
-  "05_05_MCH_2_1__": "DJI_0949.JPG",
-  "05_05_MCH_4_1__": "DJI_0958.JPG",
-  "05_05_MCH_4_2__": "DJI_0958.JPG",
-  "05_05_MCH_5_2__": "DJI_0958.JPG",
-  "05_05_MCH_5_3__": "DJI_0952.JPG",
-  "05_05_MCH_6_1__": "DJI_0958.JPG",
-  "05_05_MCH_6_2__": "DJI_0958.JPG",
-  "05_05_MCH_6_5__": "DJI_0958.JPG",
-  "05_05_MCH_8_2__": "DJI_0958.JPG",
-  "05_06_ARRO_5_1__": "DJI_0940.JPG",
-  "02_03_4_2_27__": "Golf_Ixtapa.png",
-  "02_03_4_2_28__": "Golf_Ixtapa.png",
-  "02_11_CONT_4A_17__": "DJI_0078.JPG",
-  "02_11_CONT_4A_18__": "DJI_0029.JPG",
-  "02_11_CONT_4A_23__": "DJI_0078.JPG",
-  "04_01_P-II_10A_1__": "DJI_0223.JPG",
-  "04_01_P-II_10_1__": "DJI_0223.JPG",
-  "04_01_P-II_11_1__": "DJI_0224.JPG",
-  "04_01_P-II_11_2__": "DJI_0224.JPG",
-  "04_01_P-II_12_1__": "DJI_0224.JPG",
-  "04_01_P-II_13_1__": "DJI_0224.JPG",
-  "04_01_P-II_13_2__": "DJI_0224.JPG",
-  "04_01_P-II_14_1__": "DJI_0222.JPG",
-  "04_01_P-II_14_2__": "DJI_0222.JPG",
-  "04_01_P-II_15_1__": "DJI_0222.JPG",
-  "04_01_P-II_16_1__": "DJI_0214.JPG",
-  "04_01_P-II_16_2__": "DJI_0214.JPG",
-  "04_01_P-II_17_1__": "DJI_0222.JPG",
-  "04_01_P-II_17_2__": "DJI_0222.JPG",
-  "04_01_P-II_18_1__": "DJI_0222.JPG",
-  "04_01_P-II_19_1__": "04_01_P-II_19_1__.JPG",
-  "04_01_P-II_1_1__": "DJI_0225.JPG",
-  "04_01_P-II_1_2__": "04_01_P-II_1_2__.JPG",
-  "04_01_P-II_1_3__": "DJI_0225.JPG",
-  "04_01_P-II_20_1__": "04_01_P-II_20_1__.JPG",
-  "04_01_P-II_2_1__": "DJI_0222.JPG",
-  "04_01_P-II_3_1__": "DJI_0223.JPG",
-  "04_01_P-II_4_1__": "DJI_0223.JPG",
-  "04_01_P-II_4_2__": "DJI_0220.JPG",
-  "04_01_P-II_4_3__": "DJI_0220.JPG",
-  "04_01_P-II_5_1__": "DJI_0225.JPG",
-  "04_01_P-II_5_2__": "DJI_0224.JPG",
-  "04_01_P-II_6_1__": "DJI_0225.JPG",
-  "04_01_P-II_7_1__": "DJI_0224.JPG",
-  "04_01_P-II_8_1__": "DJI_0224.JPG",
-  "04_01_P-II_9_1__": "DJI_0223.JPG",
-  "04_01_P-II__RAMBLA__": "04_01_P-II__RAMBLA__.JPG",
-  "06_02_10_10_10__": "DJI_0244.JPG",
-  "06_02_10_10_11__": "DJI_0244.JPG",
-  "06_02_10_10_12__": "DJI_0243.JPG",
-  "06_02_10_10_13__": "DJI_0241.JPG",
-  "06_02_10_10_14__": "DJI_0241.JPG",
-  "06_02_10_10_15__": "DJI_0241.JPG",
-  "06_02_10_10_16__": "DJI_0240.JPG",
-  "06_02_10_10_17__": "DJI_0240.JPG",
-  "06_02_10_10_20__": "DJI_0239.JPG",
-  "06_02_10_10_21__": "DJI_0239.JPG",
-  "06_02_10_10_47__": "DJI_0239.JPG",
-  "06_02_10_10_48__": "DJI_0239.JPG"
+  "02_11_CONT_4A_12": {
+    "folder": "Ixtapa",
+    "id": "02_11_CONT_4A_12__",
+    "image": "02_11_CONT_4A_12__.JPG"
+  },
+  "02_11_CONT_4A_13": {
+    "folder": "Ixtapa",
+    "id": "02_11_CONT_4A_13__",
+    "image": "02_11_CONT_4A_13__.JPG"
+  },
+  "02_11_CONT_4A_17": {
+    "folder": "Ixtapa",
+    "id": "02_11_CONT_4A_17__",
+    "image": "DJI_0078.JPG"
+  },
+  "02_11_CONT_4A_18": {
+    "folder": "Ixtapa",
+    "id": "02_11_CONT_4A_18__",
+    "image": "DJI_0029.JPG"
+  },
+  "02_11_CONT_4A_23": {
+    "folder": "Ixtapa",
+    "id": "02_11_CONT_4A_23__",
+    "image": "DJI_0078.JPG"
+  },
+  "04_01_P-II_10A_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_10A_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_P-II_10_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_10_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_P-II_11_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_11_1__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_11_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_11_2__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_12_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_12_1__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_13_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_13_1__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_13_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_13_2__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_14_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_14_1__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_14_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_14_2__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_15_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_15_1__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_16_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_16_1__",
+    "image": "DJI_0214.JPG"
+  },
+  "04_01_P-II_16_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_16_2__",
+    "image": "DJI_0214.JPG"
+  },
+  "04_01_P-II_17_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_17_1__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_17_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_17_2__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_18_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_18_1__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_19_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_19_1__",
+    "image": "04_01_P-II_19_1__.JPG"
+  },
+  "04_01_P-II_1_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_1_1__",
+    "image": "DJI_0225.JPG"
+  },
+  "04_01_P-II_1_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_1_2__",
+    "image": "04_01_P-II_1_2__.JPG"
+  },
+  "04_01_P-II_1_3": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_1_3__",
+    "image": "DJI_0225.JPG"
+  },
+  "04_01_P-II_20_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_20_1__",
+    "image": "04_01_P-II_20_1__.JPG"
+  },
+  "04_01_P-II_2_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_2_1__",
+    "image": "DJI_0222.JPG"
+  },
+  "04_01_P-II_3_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_3_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_P-II_4_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_4_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_P-II_4_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_4_2__",
+    "image": "DJI_0220.JPG"
+  },
+  "04_01_P-II_4_3": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_4_3__",
+    "image": "DJI_0220.JPG"
+  },
+  "04_01_P-II_5_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_5_1__",
+    "image": "DJI_0225.JPG"
+  },
+  "04_01_P-II_5_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_5_2__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_6_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_6_1__",
+    "image": "DJI_0225.JPG"
+  },
+  "04_01_P-II_7_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_7_1__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_8_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_8_1__",
+    "image": "DJI_0224.JPG"
+  },
+  "04_01_P-II_9_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_9_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_P-II__RAMBLA": {
+    "folder": "Loreto",
+    "id": "04_01_P-II__RAMBLA__",
+    "image": "04_01_P-II__RAMBLA__.JPG"
+  },
+  "06_02_10_10_10": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_10__",
+    "image": "DJI_0244.JPG"
+  },
+  "06_02_10_10_11": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_11__",
+    "image": "DJI_0244.JPG"
+  },
+  "06_02_10_10_12": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_12__",
+    "image": "DJI_0243.JPG"
+  },
+  "06_02_10_10_13": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_13__",
+    "image": "DJI_0241.JPG"
+  },
+  "06_02_10_10_14": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_14__",
+    "image": "DJI_0241.JPG"
+  },
+  "06_02_10_10_15": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_15__",
+    "image": "DJI_0241.JPG"
+  },
+  "06_02_10_10_16": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_16__",
+    "image": "DJI_0240.JPG"
+  },
+  "06_02_10_10_17": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_17__",
+    "image": "DJI_0240.JPG"
+  },
+  "06_02_10_10_20": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_20__",
+    "image": "DJI_0239.JPG"
+  },
+  "06_02_10_10_21": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_21__",
+    "image": "DJI_0239.JPG"
+  },
+  "06_02_10_10_47": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_47__",
+    "image": "DJI_0239.JPG"
+  },
+  "06_02_10_10_48": {
+    "folder": "Nopolo",
+    "id": "06_02_10_10_48__",
+    "image": "DJI_0239.JPG"
+  },
+  "04_01_II_1_2": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_1_2__",
+    "image": "04_01_P-II_1_2__.JPG"
+  },
+  "04_01_II_1_3": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_1_3__",
+    "image": "DJI_0225.JPG"
+  },
+  "04_01_II_3_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_3_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_I_10_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_10_1__",
+    "image": "DJI_0223.JPG"
+  },
+  "04_01_I_11_1": {
+    "folder": "Loreto",
+    "id": "04_01_P-II_11_1__",
+    "image": "DJI_0224.JPG"
+  }
 }
