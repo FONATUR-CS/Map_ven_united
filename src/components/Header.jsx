@@ -46,10 +46,10 @@ export function Header({
 
       <div className="flex items-center gap-1 sm:gap-2 lg:gap-4 flex-shrink-0">
         {activeLayers.length > 0 && (
-          <div className="hidden md:flex items-center gap-2 bg-black/20 backdrop-blur-md p-1.5 rounded-full border border-white/10 mr-1 sm:mr-2">
+          <div className="flex items-center gap-1 md:gap-2 bg-black/20 backdrop-blur-md p-1 md:p-1.5 rounded-full border border-white/10 mr-1 sm:mr-2">
             <button
               onClick={() => toggleLayer('convenciones')}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all ${
+              className={`flex items-center gap-1 md:gap-1.5 px-2 py-1 md:px-3 md:py-1.5 rounded-full text-[10px] md:text-xs font-semibold tracking-wide transition-all ${
                 activeLayers.includes('convenciones')
                   ? 'bg-teal-500 text-white shadow-sm shadow-teal-500/20'
                   : 'text-white/60 hover:text-white hover:bg-white/10'
@@ -59,12 +59,12 @@ export function Header({
                 size={14}
                 className={activeLayers.includes('convenciones') ? 'text-teal-100' : ''}
               />
-              Convenciones
+              <span className="hidden md:inline">Convenciones</span>
             </button>
-            <div className="w-px h-4 bg-white/20"></div>
+            <div className="w-px h-3 md:h-4 bg-white/20"></div>
             <button
               onClick={() => toggleLayer('inversiones')}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all ${
+              className={`flex items-center gap-1 md:gap-1.5 px-2 py-1 md:px-3 md:py-1.5 rounded-full text-[10px] md:text-xs font-semibold tracking-wide transition-all ${
                 activeLayers.includes('inversiones')
                   ? 'bg-red-600 text-white shadow-sm shadow-red-600/20'
                   : 'text-white/60 hover:text-white hover:bg-white/10'
@@ -74,12 +74,12 @@ export function Header({
                 size={14}
                 className={activeLayers.includes('inversiones') ? 'text-red-200' : ''}
               />
-              Grandes Inversiones
+              <span className="hidden md:inline">Grandes Inversiones</span>
             </button>
-            <div className="w-px h-4 bg-white/20"></div>
+            <div className="w-px h-3 md:h-4 bg-white/20"></div>
             <button
               onClick={() => toggleLayer('ventas')}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all ${
+              className={`flex items-center gap-1 md:gap-1.5 px-2 py-1 md:px-3 md:py-1.5 rounded-full text-[10px] md:text-xs font-semibold tracking-wide transition-all ${
                 activeLayers.includes('ventas')
                   ? 'bg-amber-500 text-white shadow-sm shadow-amber-500/20'
                   : 'text-white/60 hover:text-white hover:bg-white/10'
@@ -89,7 +89,7 @@ export function Header({
                 size={14}
                 className={activeLayers.includes('ventas') ? 'text-amber-100' : ''}
               />
-              Ventas
+              <span className="hidden md:inline">Ventas</span>
             </button>
           </div>
         )}
