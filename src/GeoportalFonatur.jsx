@@ -1116,17 +1116,19 @@ const GeoportalFonatur = () => {
                       </div>
                     </div>
 
-                    <div className="text-right">
-                      <p className="text-[10px] text-slate-400 uppercase tracking-widest mb-0.5">
-                        {t.label_price}
-                      </p>
-                      <p className="font-serif-display text-xl text-[#022f2a]">
-                        ${convertPrice(item.properties.precio_numeric, currency, rates)}
-                        <span className="text-[10px] ml-1 font-sans-body font-bold text-[#d4a855]">
-                          {currency}
-                        </span>
-                      </p>
-                    </div>
+                    {item.source === 'ventas' && (
+                      <div className="text-right">
+                        <p className="text-[10px] text-slate-400 uppercase tracking-widest mb-0.5">
+                          {t.label_price}
+                        </p>
+                        <p className="font-serif-display text-xl text-[#022f2a]">
+                          ${convertPrice(item.properties.precio_numeric, currency, rates)}
+                          <span className="text-[10px] ml-1 font-sans-body font-bold text-[#d4a855]">
+                            {currency}
+                          </span>
+                        </p>
+                      </div>
+                    )}
                   </div>
                 </div>
               ))}
@@ -1398,17 +1400,19 @@ const GeoportalFonatur = () => {
                   {selectedLot.properties.superficie} m²
                 </p>
               </div>
-              <div className="p-4 bg-slate-50/50 rounded-2xl border border-slate-100 hover:border-[#d4a855]/30 transition-colors">
-                <p className="text-[9px] text-slate-400 uppercase tracking-widest font-bold mb-1">
-                  {t.label_price}
-                </p>
-                <div className="flex items-baseline gap-1">
-                  <p className="font-serif-display text-lg text-[#022f2a]">
-                    ${convertPrice(selectedLot.properties.precio_numeric, currency, rates)}
+              {selectedLot.source === 'ventas' && (
+                <div className="p-4 bg-slate-50/50 rounded-2xl border border-slate-100 hover:border-[#d4a855]/30 transition-colors">
+                  <p className="text-[9px] text-slate-400 uppercase tracking-widest font-bold mb-1">
+                    {t.label_price}
                   </p>
-                  <span className="text-[10px] font-bold text-[#d4a855]">{currency}</span>
+                  <div className="flex items-baseline gap-1">
+                    <p className="font-serif-display text-lg text-[#022f2a]">
+                      ${convertPrice(selectedLot.properties.precio_numeric, currency, rates)}
+                    </p>
+                    <span className="text-[10px] font-bold text-[#d4a855]">{currency}</span>
+                  </div>
                 </div>
-              </div>
+              )}
               {landUseDescription && (
                 <div className="col-span-2 p-4 bg-slate-50/50 rounded-2xl border border-slate-100 max-h-48 overflow-y-auto custom-scrollbar">
                   <p className="text-[9px] text-slate-400 uppercase tracking-widest font-bold mb-2">
