@@ -351,3 +351,90 @@ export function processEventosGeoJsonData(geoJsonData, rates) {
     return [];
   }
 }
+
+// ============================================================
+// LICITACION LAYER PROCESSOR
+// ============================================================
+
+export function processLicitacionFeature(feature, index, rates) {
+  if (!feature.geometry || !feature.geometry.coordinates) return null;
+
+  const p = feature.properties || {};
+  const position = calculateCentroid(feature.geometry);
+  const rawUso = String(p.Descripci_ || p['Descripci_'] || '').trim();
+  const lotType = determineLotType(rawUso);
+
+  const precioNumeric = parseVentasPrice(p.Precio_Sal);
+  const precioUsd = rates?.USD ? Math.round(precioNumeric / rates.USD) : null;
+  const precioEur = rates?.EUR ? Math.round(precioNumeric / rates.EUR) : null;
+
+  const formatMXN = n =>
+    n > 0
+      ? new Intl.NumberFormat('es-MX', {
+          style: 'currency',
+          currency: 'MXN',
+          maximumFractionDigits: 0,
+        }).format(n)
+      : 'N/D';
+  const formatUSD = n =>
+    n && n > 0
+      ? new Intl.NumberFormat('en-US', {
+          style: 'currency',
+          currency: 'USD',
+          maximumFractionDigits: 0,
+        }).format(n)
+      : 'N/D';
+  const formatEUR = n =>
+    n && n > 0
+      ? new Intl.NumberFormat('de-DE', {
+          style: 'currency',
+          currency: 'EUR',
+          maximumFractionDigits: 0,
+        }).format(n)
+      : 'N/D';
+
+  return {
+    id: 40000 + index,
+    source: 'licitacion',
+    properties: {
+      lote: String(p.Lote || '').trim(),
+      manzana: String(p.Manzana || '').trim(),
+      seccion: String(p.Secci__n || p['Secci__n'] || '').trim(),
+      desarrollo: String(p.Desarrollo || p.Name || '').trim(),
+      uso_suelo: rawUso,
+      estatus: (p.Disponible || 'N/D') === 'Sí' ? 'Disponible' : String(p.Disponible || 'N/D'),
+      superficie: p.Superf_fmt || String(p.Superficie || '0'),
+      precio: formatMXN(precioNumeric),
+      precio_usd: formatUSD(precioUsd),
+      precio_eur: formatEUR(precioEur),
+      precio_numeric: precioNumeric,
+      clave: String(p.CLAVE_GNPI || '').trim(),
+      roi: 'N/A',
+      clave_uso: String(p.Clave_uso || p['Clave de U'] || '').trim(),
+      link_catalogo: String(p.Link_Catal || '').trim(),
+      disponible: String(p.Disponible || '').trim(),
+      ...p,
+    },
+    position,
+    imgType: lotType,
+    geometry: feature.geometry,
+  };
+}
+
+export function processLicitacionGeoJsonData(geoJsonData, rates) {
+  try {
+    if (!geoJsonData?.features) {
+      console.warn('⚠️ Invalid Licitacion GeoJSON data');
+      return [];
+    }
+    console.log(`⚖️ Processing ${geoJsonData.features.length} lots from Licitacion GeoJSON...`);
+    const lots = geoJsonData.features
+      .map((f, i) => processLicitacionFeature(f, i, rates))
+      .filter(Boolean);
+    console.log(`✅ Licitacion layer: ${lots.length} lots processed`);
+    return lots;
+  } catch (err) {
+    console.error('❌ Error processing Licitacion GeoJSON:', err);
+    return [];
+  }
+}

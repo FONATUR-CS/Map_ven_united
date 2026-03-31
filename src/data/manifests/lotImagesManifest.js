@@ -5,7 +5,7 @@
 export const LOT_IMAGES_MANIFEST = {
   "05_02_O_11_1": {
     "folder": "Huatulco",
-    "id": "05_02_O_11_1_\u00d8",
+    "id": "05_02_O_11_1_Ø",
     "images": [
       "1.webp",
       "2.webp",
@@ -36,53 +36,53 @@ export const LOT_IMAGES_MANIFEST = {
     "folder": "Huatulco",
     "id": "05_05_MCH_2_1__",
     "images": [
-      "1.1. Lote 1, Manzana 2, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 1, Manzana 2, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 1, Manzana 2, Mirador Chahu\u00e9.webp",
-      "1.4. Lote 1, Manzana 2, Mirador Chahu\u00e9.webp",
-      "1.5. Lote 1, Manzana 2, Mirador Chahu\u00e9.webp",
-      "2. LOTE 1 MANZANA 2 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3. Lt 1, Mz 2, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 1, Manzana 2, Mirador Chahué.webp",
+      "1.2. Lote 1, Manzana 2, Mirador Chahué.webp",
+      "1.3. Lote 1, Manzana 2, Mirador Chahué.webp",
+      "1.4. Lote 1, Manzana 2, Mirador Chahué.webp",
+      "1.5. Lote 1, Manzana 2, Mirador Chahué.webp",
+      "2. LOTE 1 MANZANA 2 MIRADOR CHAHUÉ_KMZ.webp",
+      "3. Lt 1, Mz 2, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_4_1": {
     "folder": "Huatulco",
     "id": "05_05_MCH_4_1__",
     "images": [
-      "1.1. Lote 1, Manzana 4, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 1, Manzana 4, Mirador Chahu\u00e9.webp",
-      "2. LOTE 1 MANZANA 4 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3. Lt 1, Mz 4, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 1, Manzana 4, Mirador Chahué.webp",
+      "1.2. Lote 1, Manzana 4, Mirador Chahué.webp",
+      "2. LOTE 1 MANZANA 4 MIRADOR CHAHUÉ_KMZ.webp",
+      "3. Lt 1, Mz 4, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_4_2": {
     "folder": "Huatulco",
     "id": "05_05_MCH_4_2__",
     "images": [
-      "1.1. Lote 2, Manzana 4, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 2, Manzana 4, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 2, Manzana 4, Mirador Chahu\u00e9.webp",
-      "2. LOTE 2 MANZANA 4 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3. Lt 2, Mz 4, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 2, Manzana 4, Mirador Chahué.webp",
+      "1.2. Lote 2, Manzana 4, Mirador Chahué.webp",
+      "1.3. Lote 2, Manzana 4, Mirador Chahué.webp",
+      "2. LOTE 2 MANZANA 4 MIRADOR CHAHUÉ_KMZ.webp",
+      "3. Lt 2, Mz 4, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_5_2": {
     "folder": "Huatulco",
     "id": "05_05_MCH_5_2__",
     "images": [
-      "1.1. Lote 2, Manzana 5, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 2, Manzana 5, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 2, Manzana 5, Mirador Chahu\u00e9.webp",
-      "2. LOTE 2 MANZANA 5 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3. Lt 2, Mz 5, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 2, Manzana 5, Mirador Chahué.webp",
+      "1.2. Lote 2, Manzana 5, Mirador Chahué.webp",
+      "1.3. Lote 2, Manzana 5, Mirador Chahué.webp",
+      "2. LOTE 2 MANZANA 5 MIRADOR CHAHUÉ_KMZ.webp",
+      "3. Lt 2, Mz 5, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_5_3": {
     "folder": "Huatulco",
     "id": "05_05_MCH_5_3__",
     "images": [
-      "2.LOTE 3 MANZANA 5 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3.Lt 3, Mz 5, Sec Mirador Chahu\u00e9_PL.webp",
+      "2.LOTE 3 MANZANA 5 MIRADOR CHAHUÉ_KMZ.webp",
+      "3.Lt 3, Mz 5, Sec Mirador Chahué_PL.webp",
       "LOTE 3 MANZANA 5 SECTOR MIRADOR CHAHUE (1).webp",
       "LOTE 3 MANZANA 5 SECTOR MIRADOR CHAHUE (2).webp",
       "LOTE 3 MANZANA 5 SECTOR MIRADOR CHAHUE (3).webp",
@@ -93,49 +93,49 @@ export const LOT_IMAGES_MANIFEST = {
     "folder": "Huatulco",
     "id": "05_05_MCH_6_1__",
     "images": [
-      "1.1. Lote 1, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 1, Manzana 6, Mirador Chahu\u00e9.webp",
-      "2.LOTE 1 MANZANA 6 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3.Lt 1, Mz 6, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 1, Manzana 6, Mirador Chahué.webp",
+      "1.2. Lote 1, Manzana 6, Mirador Chahué.webp",
+      "2.LOTE 1 MANZANA 6 MIRADOR CHAHUÉ_KMZ.webp",
+      "3.Lt 1, Mz 6, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_6_2": {
     "folder": "Huatulco",
     "id": "05_05_MCH_6_2__",
     "images": [
-      "1.1. Lote 2, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 2, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 2, Manzana 6, Mirador Chahu\u00e9.webp",
-      "2. LOTE 2 MANZANA 6 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3. Lt 2, Mz 6, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 2, Manzana 6, Mirador Chahué.webp",
+      "1.2. Lote 2, Manzana 6, Mirador Chahué.webp",
+      "1.3. Lote 2, Manzana 6, Mirador Chahué.webp",
+      "2. LOTE 2 MANZANA 6 MIRADOR CHAHUÉ_KMZ.webp",
+      "3. Lt 2, Mz 6, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_6_5": {
     "folder": "Huatulco",
     "id": "05_05_MCH_6_5__",
     "images": [
-      "1.1. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.4. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.5. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.6. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "1.7. Lote 5, Manzana 6, Mirador Chahu\u00e9.webp",
-      "2.LOTE 5 MANZANA 6 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3.Lt 5, Mz 6, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.2. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.3. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.4. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.5. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.6. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "1.7. Lote 5, Manzana 6, Mirador Chahué.webp",
+      "2.LOTE 5 MANZANA 6 MIRADOR CHAHUÉ_KMZ.webp",
+      "3.Lt 5, Mz 6, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_05_MCH_8_2": {
     "folder": "Huatulco",
     "id": "05_05_MCH_8_2__",
     "images": [
-      "1.1. Lote 2, Manzana 8, Mirador Chahu\u00e9.webp",
-      "1.2. Lote 2, Manzana 8, Mirador Chahu\u00e9.webp",
-      "1.3. Lote 2, Manzana 8, Mirador Chahu\u00e9.webp",
-      "1.4. Lote 2, Manzana 8, Mirador Chahu\u00e9.webp",
-      "1.5. Lote 2, Manzana 8, Mirador Chahu\u00e9.webp",
-      "2.LOTE 2 MANZANA 8 MIRADOR CHAHU\u00c9_KMZ.webp",
-      "3.Lt 2, Mz 8, Sec Mirador Chahu\u00e9_PL.webp"
+      "1.1. Lote 2, Manzana 8, Mirador Chahué.webp",
+      "1.2. Lote 2, Manzana 8, Mirador Chahué.webp",
+      "1.3. Lote 2, Manzana 8, Mirador Chahué.webp",
+      "1.4. Lote 2, Manzana 8, Mirador Chahué.webp",
+      "1.5. Lote 2, Manzana 8, Mirador Chahué.webp",
+      "2.LOTE 2 MANZANA 8 MIRADOR CHAHUÉ_KMZ.webp",
+      "3.Lt 2, Mz 8, Sec Mirador Chahué_PL.webp"
     ]
   },
   "05_06_ARRO_5_1": {
@@ -297,7 +297,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_11": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_11_\u00d8",
+    "id": "02_03_1_10_11_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.11.33_2b34418a.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.11.33_8e8bc447.webp",
@@ -308,7 +308,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_15": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_15_\u00d8",
+    "id": "02_03_1_10_15_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.14.20_83fe3ae7.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.14.21_045b6aca.webp",
@@ -319,7 +319,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_19": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_19_\u00d8",
+    "id": "02_03_1_10_19_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.15.41_900b4c31.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.15.41_d53dd9ed.webp",
@@ -330,7 +330,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_20": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_20_\u00d8",
+    "id": "02_03_1_10_20_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 12.05.56_4614cffc.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 12.05.56_db15273c.webp",
@@ -341,7 +341,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_21": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_21_\u00d8",
+    "id": "02_03_1_10_21_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.16.48_4cb317e0.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.16.48_8be7ec9d.webp",
@@ -352,7 +352,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_22": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_22_\u00d8",
+    "id": "02_03_1_10_22_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.24.49_3bdbfb92.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.24.49_6b860da1.webp",
@@ -363,7 +363,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_10_25": {
     "folder": "Ixtapa",
-    "id": "02_03_1_10_25_\u00d8",
+    "id": "02_03_1_10_25_Ø",
     "images": [
       "1.1Imagen de WhatsApp 2023-10-05 a las 10.07.49_0a738818.webp",
       "1.2Imagen de WhatsApp 2023-10-05 a las 10.07.49_a7e192e3.webp",
@@ -374,7 +374,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_6_338": {
     "folder": "Ixtapa",
-    "id": "02_03_1_6_338_\u00d8",
+    "id": "02_03_1_6_338_Ø",
     "images": [
       "1.Imagen de WhatsApp 2023-10-05 a las 11.53.29_2b7fcee7.webp",
       "1.Imagen de WhatsApp 2023-10-05 a las 11.53.29_6ee2cdce.webp",
@@ -385,7 +385,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_1_9_24": {
     "folder": "Ixtapa",
-    "id": "02_03_1_9_24_\u00d8",
+    "id": "02_03_1_9_24_Ø",
     "images": [
       "1.1IMG20230516123514.webp",
       "1.2IMG20230516123550.webp",
@@ -396,7 +396,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "02_03_2_6_394": {
     "folder": "Ixtapa",
-    "id": "02_03_2_6_394_\u00d8",
+    "id": "02_03_2_6_394_Ø",
     "images": [
       "1.1WhatsApp Image 2023-10-05 at 10.48.19 AM.webp",
       "1.2WhatsApp Image 2023-10-05 at 10.48.21 AM (1).webp",
@@ -412,7 +412,7 @@ export const LOT_IMAGES_MANIFEST = {
       "1.1IMG20230516103753.webp",
       "1.2IMG20230516103933.webp",
       "2.LOTE 27 MZ 2 4TA SEC RESI CAMPO GOLF KMZ.webp",
-      "3.LT 27 MZ 2 4A SECCI\u00d3N RESIDENCIAL I CAMPO DE GOLF_PL.webp"
+      "3.LT 27 MZ 2 4A SECCIÓN RESIDENCIAL I CAMPO DE GOLF_PL.webp"
     ]
   },
   "02_03_4_2_28": {
@@ -422,7 +422,7 @@ export const LOT_IMAGES_MANIFEST = {
       "1.1IMG20230516103908.webp",
       "1.2IMG20230516103922.webp",
       "2.LOTE 28 MZ 2 4TA SEC RESI CAMPO GOLF KMZ.webp",
-      "3.LT 28 MZ 2 4A SECCI\u00d3N RESIDENCIAL I CAMPO DE GOLF_PL.webp"
+      "3.LT 28 MZ 2 4A SECCIÓN RESIDENCIAL I CAMPO DE GOLF_PL.webp"
     ]
   },
   "02_11_CON1__G10": {
@@ -1252,7 +1252,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_III_13_2": {
     "folder": "Loreto",
-    "id": "04_01_III_13_2_\u00d8",
+    "id": "04_01_III_13_2_Ø",
     "images": [
       "1.M13,l2,sm3_15082023_185149.webp",
       "2.-_LOTE 2 MANZANA 13 Supermanzana III KMZ.webp",
@@ -1261,7 +1261,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_III_13_3": {
     "folder": "Loreto",
-    "id": "04_01_III_13_3_\u00d8",
+    "id": "04_01_III_13_3_Ø",
     "images": [
       "1.M13,l3,sm3_15082023_185210.webp",
       "2.-_LOTE 3 MANZANA 13 Supermanzana III KMZ.webp",
@@ -1270,7 +1270,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_III_13_4": {
     "folder": "Loreto",
-    "id": "04_01_III_13_4_\u00d8",
+    "id": "04_01_III_13_4_Ø",
     "images": [
       "1.M13,l4,sm3_15082023_185230.webp",
       "2.-_LOTE 4 MANZANA 13 Supermanzana III KMZ.webp",
@@ -1279,7 +1279,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_III_9_2": {
     "folder": "Loreto",
-    "id": "04_01_III_9_2_\u00d8",
+    "id": "04_01_III_9_2_Ø",
     "images": [
       "1.1_M9,l2,sm3_15082023_183740.webp",
       "1.2_M9,l2,sm3_15082023_183825.webp",
@@ -1290,7 +1290,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_10": {
     "folder": "Loreto",
-    "id": "04_01_II_1_10_\u00d8",
+    "id": "04_01_II_1_10_Ø",
     "images": [
       "1. M1,l10,sm2_15082023_062807.webp",
       "2.-_Loreto LOTE 10 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1299,7 +1299,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_11": {
     "folder": "Loreto",
-    "id": "04_01_II_1_11_\u00d8",
+    "id": "04_01_II_1_11_Ø",
     "images": [
       "1. M1,l11,sm2_15082023_062832.webp",
       "2.-_Loreto LOTE 11 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1308,7 +1308,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_12": {
     "folder": "Loreto",
-    "id": "04_01_II_1_12_\u00d8",
+    "id": "04_01_II_1_12_Ø",
     "images": [
       "1. M1,l12,sm2_15082023_062920.webp",
       "2.-_Loreto LOTE 12 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1317,7 +1317,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_13": {
     "folder": "Loreto",
-    "id": "04_01_II_1_13_\u00d8",
+    "id": "04_01_II_1_13_Ø",
     "images": [
       "1. M1,l13,sm2_15082023_063014.webp",
       "2.-_LOTE 13 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1326,7 +1326,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_14": {
     "folder": "Loreto",
-    "id": "04_01_II_1_14_\u00d8",
+    "id": "04_01_II_1_14_Ø",
     "images": [
       "1. M1,l14,sm2_15082023_063044.webp",
       "2.-_LOTE 14 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1335,7 +1335,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_2": {
     "folder": "Loreto",
-    "id": "04_01_II_1_2_\u00d8",
+    "id": "04_01_II_1_2_Ø",
     "images": [
       "1. M1,l2,sm2_15082023_063436.webp",
       "2.-_Loreto LOTE 2 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1344,7 +1344,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_3": {
     "folder": "Loreto",
-    "id": "04_01_II_1_3_\u00d8",
+    "id": "04_01_II_1_3_Ø",
     "images": [
       "1. M1,l3,sm2_15082023_063523.webp",
       "2.-_LOTE 3 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1353,7 +1353,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_4": {
     "folder": "Loreto",
-    "id": "04_01_II_1_4_\u00d8",
+    "id": "04_01_II_1_4_Ø",
     "images": [
       "1. M1,l4,sm2_15082023_063601.webp",
       "2.-_Loreto LOTE 4 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1362,7 +1362,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_5": {
     "folder": "Loreto",
-    "id": "04_01_II_1_5_\u00d8",
+    "id": "04_01_II_1_5_Ø",
     "images": [
       "1. M1,l5,sm2_15082023_063659.webp",
       "2.-_Loreto LOTE 5 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1371,7 +1371,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_6": {
     "folder": "Loreto",
-    "id": "04_01_II_1_6_\u00d8",
+    "id": "04_01_II_1_6_Ø",
     "images": [
       "1. M1,l6,sm2_15082023_063747.webp",
       "2.-_Loreto LOTE 6 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1380,7 +1380,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_7": {
     "folder": "Loreto",
-    "id": "04_01_II_1_7_\u00d8",
+    "id": "04_01_II_1_7_Ø",
     "images": [
       "1. M1,l7,sm2_15082023_063810.webp",
       "2.-_Loreto LOTE 7 MANZANA 1 Supermanzana II KMZ.webp",
@@ -1389,7 +1389,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_1_8": {
     "folder": "Loreto",
-    "id": "04_01_II_1_8_\u00d8",
+    "id": "04_01_II_1_8_Ø",
     "images": [
       "1. M1,l8,sm2_15082023_063829.webp",
       "1. M1,l8,sm2_15082023_063900.webp",
@@ -1400,7 +1400,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_2_2": {
     "folder": "Loreto",
-    "id": "04_01_II_2_2_\u00d8",
+    "id": "04_01_II_2_2_Ø",
     "images": [
       "1. M2,l2,sm2_15082023_064636.webp",
       "1. M2,l2,sm2_15082023_064653.webp",
@@ -1410,7 +1410,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_3_1": {
     "folder": "Loreto",
-    "id": "04_01_II_3_1_\u00d8",
+    "id": "04_01_II_3_1_Ø",
     "images": [
       "1. M3,l1,sm2_15082023_065442.webp",
       "1. M3,l1,sm2_15082023_065506.webp",
@@ -1421,7 +1421,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_II_3_8": {
     "folder": "Loreto",
-    "id": "04_01_II_3_8_\u00d8",
+    "id": "04_01_II_3_8_Ø",
     "images": [
       "1. M3,l8,sm2_15082023_065230.webp",
       "1. M3,l8,sm2_15082023_065243.webp",
@@ -1432,7 +1432,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_12": {
     "folder": "Loreto",
-    "id": "04_01_I_10_12_\u00d8",
+    "id": "04_01_I_10_12_Ø",
     "images": [
       "1.CIP LORETO_L12 M10 SM1_14082023_182537.webp",
       "2.-_LOTE 12 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1441,7 +1441,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_13": {
     "folder": "Loreto",
-    "id": "04_01_I_10_13_\u00d8",
+    "id": "04_01_I_10_13_Ø",
     "images": [
       "1.CIP LORETO_L13 M10 SM1_14082023_182449.webp",
       "2.-_LOTE 13 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1450,7 +1450,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_14": {
     "folder": "Loreto",
-    "id": "04_01_I_10_14_\u00d8",
+    "id": "04_01_I_10_14_Ø",
     "images": [
       "1.CIP LORETO_L14 1.M10 SM1_14082023_182419.webp",
       "2.-_LOTE 14 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1459,7 +1459,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_15": {
     "folder": "Loreto",
-    "id": "04_01_I_10_15_\u00d8",
+    "id": "04_01_I_10_15_Ø",
     "images": [
       "1.CIP LORETO_L15 1.M10 SM1_14082023_182345.webp",
       "2.-_LOTE 15 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1468,7 +1468,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_17": {
     "folder": "Loreto",
-    "id": "04_01_I_10_17_\u00d8",
+    "id": "04_01_I_10_17_Ø",
     "images": [
       "1.CIP LORETO_L17 1.M10 SM1_14082023_182223.webp",
       "2.-_LOTE 17 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1477,7 +1477,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_18": {
     "folder": "Loreto",
-    "id": "04_01_I_10_18_\u00d8",
+    "id": "04_01_I_10_18_Ø",
     "images": [
       "1.CIP LORETO_L18 M 10 SM1_14082023_182124.webp",
       "2.-_LOTE 18 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1486,7 +1486,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_1": {
     "folder": "Loreto",
-    "id": "04_01_I_10_1_\u00d8",
+    "id": "04_01_I_10_1_Ø",
     "images": [
       "1.CIP LORETO_L1 M10 SM1_14082023_182015.webp",
       "2.-_LOTE 1 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1495,7 +1495,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_4": {
     "folder": "Loreto",
-    "id": "04_01_I_10_4_\u00d8",
+    "id": "04_01_I_10_4_Ø",
     "images": [
       "1.CIP LORETO_L4 M10 SM1_14082023_183654.webp",
       "2.-_LOTE 4 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1504,7 +1504,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_6": {
     "folder": "Loreto",
-    "id": "04_01_I_10_6_\u00d8",
+    "id": "04_01_I_10_6_Ø",
     "images": [
       "1.CIP LORETO_L6 M10 SM1_14082023_183523.webp",
       "2.-_LOTE 6 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1513,7 +1513,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_7": {
     "folder": "Loreto",
-    "id": "04_01_I_10_7_\u00d8",
+    "id": "04_01_I_10_7_Ø",
     "images": [
       "1.CIP LORETO_L7 M10 SM1_14082023_183449.webp",
       "2.-_LOTE 7 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1522,7 +1522,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_10_8": {
     "folder": "Loreto",
-    "id": "04_01_I_10_8_\u00d8",
+    "id": "04_01_I_10_8_Ø",
     "images": [
       "1.CIP LORETO_L8 M10 SM1_14082023_183312.webp",
       "2.-_LOTE 8 MANZANA 10 Supermanzana I KMZ.webp",
@@ -1531,7 +1531,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_10": {
     "folder": "Loreto",
-    "id": "04_01_I_11_10_\u00d8",
+    "id": "04_01_I_11_10_Ø",
     "images": [
       "1.CIP LORETO_L10 M11 SM1_14082023_185752.webp",
       "1.SMI-MZ11_16.webp",
@@ -1542,7 +1542,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_11": {
     "folder": "Loreto",
-    "id": "04_01_I_11_11_\u00d8",
+    "id": "04_01_I_11_11_Ø",
     "images": [
       "1.CIP LORETO_L11 M11 SM1_14082023_184532.webp",
       "1.SMI-MZ11_19.webp",
@@ -1553,7 +1553,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_12": {
     "folder": "Loreto",
-    "id": "04_01_I_11_12_\u00d8",
+    "id": "04_01_I_11_12_Ø",
     "images": [
       "1.CIP LORETO_L12 M11 SM1_14082023_184647.webp",
       "1.SMI-MZ11_23.webp",
@@ -1563,7 +1563,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_1": {
     "folder": "Loreto",
-    "id": "04_01_I_11_1_\u00d8",
+    "id": "04_01_I_11_1_Ø",
     "images": [
       "1.CIP LORETO_L1 M11 SM1_14082023_184152.webp",
       "1.SMI-MZ11_01.webp",
@@ -1574,7 +1574,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_3": {
     "folder": "Loreto",
-    "id": "04_01_I_11_3_\u00d8",
+    "id": "04_01_I_11_3_Ø",
     "images": [
       "1.M6,l3,sm1_14082023_185519.webp",
       "1.SMI-MZ11_09.webp",
@@ -1584,7 +1584,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_8": {
     "folder": "Loreto",
-    "id": "04_01_I_11_8_\u00d8",
+    "id": "04_01_I_11_8_Ø",
     "images": [
       "1.CIP LORETO_L8 M11 SM1_14082023_185921.webp",
       "1.SMI-MZ11_14.webp",
@@ -1594,7 +1594,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_I_11_9": {
     "folder": "Loreto",
-    "id": "04_01_I_11_9_\u00d8",
+    "id": "04_01_I_11_9_Ø",
     "images": [
       "1.CIP LORETO_L9 M11 SM1_14082023_185832.webp",
       "1.SMI-MZ11_15.webp",
@@ -1717,7 +1717,7 @@ export const LOT_IMAGES_MANIFEST = {
   },
   "04_01_P-II_10A_1": {
     "folder": "Loreto",
-    "id": "04_01_P-II_10A_1_\u00d8",
+    "id": "04_01_P-II_10A_1_Ø",
     "images": [
       "1.1_Mz 10A ZV PARQUE - Lt 1-1.webp",
       "1.2_Mz 10A ZV PARQUE - Lt 1-2.webp",
@@ -5904,6 +5904,432 @@ export const LOT_IMAGES_MANIFEST = {
       "1.LT 2_4 MZ 9 SMZ II.webp",
       "2.LT 2 MZ 9 SMZ II_KMZ.webp",
       "3.PLANO LT 2 MZ 9 SMZ IV_PL.webp"
+    ]
+  },
+  "05_02_K_13_11": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_11_",
+    "images": [
+      "01.webp",
+      "2d6aa7a4-6b28-4797-b189-83d49a61d259.webp",
+      "305d41a5-6c4e-4a8e-b90e-f0c142dfeca9.webp",
+      "4227e514-f096-456f-939e-29054982c4d8.webp",
+      "8a7ca12c-2b40-4e52-a364-24a9e3b97b04.webp"
+    ]
+  },
+  "05_02_K_13_11_": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_11_",
+    "images": [
+      "01.webp",
+      "2d6aa7a4-6b28-4797-b189-83d49a61d259.webp",
+      "305d41a5-6c4e-4a8e-b90e-f0c142dfeca9.webp",
+      "4227e514-f096-456f-939e-29054982c4d8.webp",
+      "8a7ca12c-2b40-4e52-a364-24a9e3b97b04.webp"
+    ]
+  },
+  "05_02_K_13_12": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_12_",
+    "images": [
+      "01.webp",
+      "3efb3736-0551-42aa-aa59-2932c9350f28.webp",
+      "594f710c-3034-486c-aaa9-8c1b337b9491.webp",
+      "a7f3d35f-7924-4c80-a782-6dcad96521e9.webp",
+      "dc033dda-801e-48fd-b475-0f7d28ce62ce.webp"
+    ]
+  },
+  "05_02_K_13_12_": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_12_",
+    "images": [
+      "01.webp",
+      "3efb3736-0551-42aa-aa59-2932c9350f28.webp",
+      "594f710c-3034-486c-aaa9-8c1b337b9491.webp",
+      "a7f3d35f-7924-4c80-a782-6dcad96521e9.webp",
+      "dc033dda-801e-48fd-b475-0f7d28ce62ce.webp"
+    ]
+  },
+  "05_02_K_13_13": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_13_",
+    "images": [
+      "01.webp",
+      "5dde9da8-1488-4956-9ab4-ffe1193539bc.webp",
+      "bcc6d1a7-f147-436a-bf85-fabdfa7c9f0a.webp",
+      "c12f14b9-bad6-4bc3-95cb-a2b70bd9645f.webp",
+      "dfc763a9-0877-46bd-aee1-5e334d6b4043.webp"
+    ]
+  },
+  "05_02_K_13_13_": {
+    "folder": "Huatulco",
+    "id": "05_02_K_13_13_",
+    "images": [
+      "01.webp",
+      "5dde9da8-1488-4956-9ab4-ffe1193539bc.webp",
+      "bcc6d1a7-f147-436a-bf85-fabdfa7c9f0a.webp",
+      "c12f14b9-bad6-4bc3-95cb-a2b70bd9645f.webp",
+      "dfc763a9-0877-46bd-aee1-5e334d6b4043.webp"
+    ]
+  },
+  "05_02_N_21_2-10": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-10_",
+    "images": [
+      "1317d92a-cc8d-4dc8-9495-a0170a3c0a90.webp",
+      "9a61fd7e-4930-4766-83bc-4507e8b9c2c8.webp",
+      "c7f62932-eddf-4336-81b4-5a49b979be7f.webp",
+      "f4c4d956-4c33-4ef4-a5e7-0465cafe323a.webp"
+    ]
+  },
+  "05_02_N_21_2-10_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-10_",
+    "images": [
+      "1317d92a-cc8d-4dc8-9495-a0170a3c0a90.webp",
+      "9a61fd7e-4930-4766-83bc-4507e8b9c2c8.webp",
+      "c7f62932-eddf-4336-81b4-5a49b979be7f.webp",
+      "f4c4d956-4c33-4ef4-a5e7-0465cafe323a.webp"
+    ]
+  },
+  "05_02_N_21_2-11": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-11_",
+    "images": [
+      "95e19b22-e916-4347-98f2-d3c2a3bc5851.webp",
+      "ba1bcf9f-2c21-45e5-8051-6a50d16380cf.webp",
+      "c0f3eab7-74d3-4916-9764-69c542d0eaa6.webp",
+      "f4784b9f-e93a-43d8-b516-9b5d40b4fe96.webp"
+    ]
+  },
+  "05_02_N_21_2-11_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-11_",
+    "images": [
+      "95e19b22-e916-4347-98f2-d3c2a3bc5851.webp",
+      "ba1bcf9f-2c21-45e5-8051-6a50d16380cf.webp",
+      "c0f3eab7-74d3-4916-9764-69c542d0eaa6.webp",
+      "f4784b9f-e93a-43d8-b516-9b5d40b4fe96.webp"
+    ]
+  },
+  "05_02_N_21_2-12": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-12_",
+    "images": [
+      "1. Lt 2-12, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-12_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-12_",
+    "images": [
+      "1. Lt 2-12, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-13": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-13_",
+    "images": [
+      "1. Lt 2-13, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-13_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-13_",
+    "images": [
+      "1. Lt 2-13, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-14": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-14_",
+    "images": [
+      "1. Lt 2-14, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-14_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-14_",
+    "images": [
+      "1. Lt 2-14, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-15": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-15_",
+    "images": [
+      "1. Lt 2-15, Mz 21, Sec N.webp",
+      "Diapositiva1.webp"
+    ]
+  },
+  "05_02_N_21_2-15_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-15_",
+    "images": [
+      "1. Lt 2-15, Mz 21, Sec N.webp",
+      "Diapositiva1.webp"
+    ]
+  },
+  "05_02_N_21_2-16": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-16_",
+    "images": [
+      "1. Lt 2-16, Mz 21, Sec N.webp",
+      "Diapositiva1.webp"
+    ]
+  },
+  "05_02_N_21_2-16_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-16_",
+    "images": [
+      "1. Lt 2-16, Mz 21, Sec N.webp",
+      "Diapositiva1.webp"
+    ]
+  },
+  "05_02_N_21_2-17": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-17_",
+    "images": [
+      "1. Lt 2-17, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-17_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-17_",
+    "images": [
+      "1. Lt 2-17, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-18": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-18_",
+    "images": [
+      "1. Lt 2-18, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-18_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-18_",
+    "images": [
+      "1. Lt 2-18, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-19": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-19_",
+    "images": [
+      "1. Lt 2-19, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-19_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-19_",
+    "images": [
+      "1. Lt 2-19, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-1": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-1_",
+    "images": [
+      "188d7323-b36b-41d8-bb81-f2c17622e811.webp",
+      "447f01fc-c703-4b6e-8ab1-0bdb1d75cdaa.webp",
+      "58fadf66-9942-4613-8372-02d214d8d7d6.webp",
+      "9b56571e-cf92-4c88-887a-956a5388bce8.webp"
+    ]
+  },
+  "05_02_N_21_2-1_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-1_",
+    "images": [
+      "188d7323-b36b-41d8-bb81-f2c17622e811.webp",
+      "447f01fc-c703-4b6e-8ab1-0bdb1d75cdaa.webp",
+      "58fadf66-9942-4613-8372-02d214d8d7d6.webp",
+      "9b56571e-cf92-4c88-887a-956a5388bce8.webp"
+    ]
+  },
+  "05_02_N_21_2-20": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-20_",
+    "images": [
+      "1. Lt 2-20, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-20_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-20_",
+    "images": [
+      "1. Lt 2-20, Mz 21, Sec N.webp",
+      "Diapositiva1.webp",
+      "Diapositiva2.webp"
+    ]
+  },
+  "05_02_N_21_2-4": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-4_",
+    "images": [
+      "1dfd4ce1-a786-4a6a-87af-ae2361d9f90c.webp",
+      "1f6662d6-b8d0-4ce8-8373-3bddfad44d6b.webp",
+      "2839151b-99ac-4362-9a2b-3eda1cd8c7b7.webp",
+      "c6f0cb14-98a5-4cc1-b3a2-42a593ce1365.webp"
+    ]
+  },
+  "05_02_N_21_2-4_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-4_",
+    "images": [
+      "1dfd4ce1-a786-4a6a-87af-ae2361d9f90c.webp",
+      "1f6662d6-b8d0-4ce8-8373-3bddfad44d6b.webp",
+      "2839151b-99ac-4362-9a2b-3eda1cd8c7b7.webp",
+      "c6f0cb14-98a5-4cc1-b3a2-42a593ce1365.webp"
+    ]
+  },
+  "05_02_N_21_2-5": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-5_",
+    "images": [
+      "58cb83aa-fe57-414c-b272-7787398a196c.webp",
+      "9b4c0678-1c92-4ee1-8ff6-598056fefa75.webp",
+      "a85e2aab-0f94-463a-9bed-ea642ac9b82b.webp",
+      "d80340be-6c69-4ef6-b2fd-74f0cb5b17c7.webp"
+    ]
+  },
+  "05_02_N_21_2-5_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-5_",
+    "images": [
+      "58cb83aa-fe57-414c-b272-7787398a196c.webp",
+      "9b4c0678-1c92-4ee1-8ff6-598056fefa75.webp",
+      "a85e2aab-0f94-463a-9bed-ea642ac9b82b.webp",
+      "d80340be-6c69-4ef6-b2fd-74f0cb5b17c7.webp"
+    ]
+  },
+  "05_02_N_21_2-6": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-6_",
+    "images": [
+      "3669f6bb-c8fc-4531-9314-fa3b80f1eed6.webp",
+      "3a598872-a266-4346-a9db-f419bd807d2f.webp",
+      "5d7e04f1-82f1-4c5d-891a-8f1e7ab937c4.webp",
+      "feee7290-9bbf-4eeb-95ec-2b625b24c112.webp"
+    ]
+  },
+  "05_02_N_21_2-6_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-6_",
+    "images": [
+      "3669f6bb-c8fc-4531-9314-fa3b80f1eed6.webp",
+      "3a598872-a266-4346-a9db-f419bd807d2f.webp",
+      "5d7e04f1-82f1-4c5d-891a-8f1e7ab937c4.webp",
+      "feee7290-9bbf-4eeb-95ec-2b625b24c112.webp"
+    ]
+  },
+  "05_02_N_21_2-7": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-7_",
+    "images": [
+      "19372c1c-68ae-484f-8a48-0f1894b474a6.webp",
+      "31a056bc-26b9-43bd-bc9d-d5de59a727c7.webp",
+      "965a2ab2-551b-4f50-88d4-91ef35566b4c.webp",
+      "dd0afea1-38ad-48b8-a37c-bbee1479b960.webp"
+    ]
+  },
+  "05_02_N_21_2-7_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-7_",
+    "images": [
+      "19372c1c-68ae-484f-8a48-0f1894b474a6.webp",
+      "31a056bc-26b9-43bd-bc9d-d5de59a727c7.webp",
+      "965a2ab2-551b-4f50-88d4-91ef35566b4c.webp",
+      "dd0afea1-38ad-48b8-a37c-bbee1479b960.webp"
+    ]
+  },
+  "05_02_N_21_2-8": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-8_",
+    "images": [
+      "18dc397a-b521-44f5-b95a-2339d4d97426.webp",
+      "45e81442-326e-47db-99b7-6dd40739ac18.webp",
+      "462854a7-aa90-4a4c-96a1-74333c46b57b.webp",
+      "72e31bd7-ec9f-4eb9-ba90-60b5b3d3f435.webp",
+      "b0db7f9a-107b-453e-9299-7f689ff414f8.webp"
+    ]
+  },
+  "05_02_N_21_2-8_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-8_",
+    "images": [
+      "18dc397a-b521-44f5-b95a-2339d4d97426.webp",
+      "45e81442-326e-47db-99b7-6dd40739ac18.webp",
+      "462854a7-aa90-4a4c-96a1-74333c46b57b.webp",
+      "72e31bd7-ec9f-4eb9-ba90-60b5b3d3f435.webp",
+      "b0db7f9a-107b-453e-9299-7f689ff414f8.webp"
+    ]
+  },
+  "05_02_N_21_2-9": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-9_",
+    "images": [
+      "1d619017-f9ee-4d96-ad19-3ee0577680a9.webp",
+      "3be7f475-9683-4588-be3d-91bd7ea34b76.webp",
+      "e79972ef-6e9d-4623-87ff-5af4ea79e3cb.webp",
+      "f7ec57c6-fd87-4e7c-aa2b-090fd5f413b5.webp"
+    ]
+  },
+  "05_02_N_21_2-9_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_21_2-9_",
+    "images": [
+      "1d619017-f9ee-4d96-ad19-3ee0577680a9.webp",
+      "3be7f475-9683-4588-be3d-91bd7ea34b76.webp",
+      "e79972ef-6e9d-4623-87ff-5af4ea79e3cb.webp",
+      "f7ec57c6-fd87-4e7c-aa2b-090fd5f413b5.webp"
+    ]
+  },
+  "05_02_N_7_2": {
+    "folder": "Huatulco",
+    "id": "05_02_N_7_2_",
+    "images": [
+      "3.1_PLANO INDIVIDUAL.webp",
+      "Diapositiva2.webp",
+      "Diapositiva4.webp",
+      "Diapositiva5.webp"
+    ]
+  },
+  "05_02_N_7_2_": {
+    "folder": "Huatulco",
+    "id": "05_02_N_7_2_",
+    "images": [
+      "3.1_PLANO INDIVIDUAL.webp",
+      "Diapositiva2.webp",
+      "Diapositiva4.webp",
+      "Diapositiva5.webp"
     ]
   }
 };

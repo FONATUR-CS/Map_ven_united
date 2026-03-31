@@ -1,7 +1,7 @@
 // src/components/Header.jsx
 // Header component with navigation, language and currency selectors
 
-import { Building2, Globe, MapPin, ShoppingBag } from 'lucide-react';
+import { Building2, Gavel, Globe, MapPin, ShoppingBag } from 'lucide-react';
 import logoInstitucional from '../assets/institucional.png';
 import texturaTop from '../assets/Textura_WEB_sup.png';
 
@@ -90,6 +90,21 @@ export function Header({
                 className={activeLayers.includes('ventas') ? 'text-amber-100' : ''}
               />
               <span className="hidden md:inline">Ventas</span>
+            </button>
+            <div className="w-px h-3 md:h-4 bg-white/20"></div>
+            <button
+              onClick={() => toggleLayer('licitacion')}
+              className={`flex items-center gap-1 md:gap-1.5 px-2 py-1 md:px-3 md:py-1.5 rounded-full text-[10px] md:text-xs font-semibold tracking-wide transition-all ${
+                activeLayers.includes('licitacion')
+                  ? 'bg-purple-600 text-white shadow-sm shadow-purple-600/20'
+                  : 'text-white/60 hover:text-white hover:bg-white/10'
+              }`}
+            >
+              <Gavel
+                size={14}
+                className={activeLayers.includes('licitacion') ? 'text-purple-100' : ''}
+              />
+              <span className="hidden md:inline">Licitación</span>
             </button>
           </div>
         )}

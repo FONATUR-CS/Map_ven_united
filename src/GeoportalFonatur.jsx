@@ -7,15 +7,18 @@ import {
   ChevronRight,
   ChevronUp,
   Compass,
+  Gavel,
   Home,
   Image,
   Layers,
   Map as MapIcon,
+  MapPin,
   Maximize2,
   Menu,
   Minus,
   Plus,
   RotateCcw,
+  ShoppingBag,
   X,
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -31,6 +34,7 @@ import {
   processEventosGeoJsonData,
   processGeoJsonData,
   processVentasGeoJsonData,
+  processLicitacionGeoJsonData,
 } from './utils/geoJsonProcessor';
 import { convertPrice, recalculateLotPrices } from './utils/priceCalculator';
 
@@ -42,10 +46,13 @@ import ventasDetailsData from './data/details/ventas_details.json';
 import eventosGeoJsonRaw from './data/layers/convenciones/Events_Lots.json?raw';
 import lotesDescUsoSueloMapping from './data/layers/convenciones/lotes_desc_uso_suelo_mapping.json';
 import geoJsonData from './data/layers/grandes_inversiones/Fitur_V1.json';
+import licitacionGeoJsonRaw from './data/layers/licitacion/20260331-LICITACIÓN 01 2026.geojson?raw';
 import ventasGeoJsonRaw from './data/layers/ventas/Lotes_ventas.geojson?raw';
 import panoramaManifest from './data/manifests/panorama_manifest.json';
+import licitacionDetailsData from './data/details/licitacion_details.json';
 const ventasGeoJsonData = JSON.parse(ventasGeoJsonRaw);
 const eventosGeoJsonData = JSON.parse(eventosGeoJsonRaw);
+const licitacionGeoJsonData = JSON.parse(licitacionGeoJsonRaw);
 
 console.log('GeoportalFonatur: Module loading with refactored architecture...');
 
@@ -79,6 +86,7 @@ const GeoportalFonatur = () => {
   const polygonLayerRef = useRef(null);
   const ventasLayerRef = useRef(null);
   const eventosLayerRef = useRef(null);
+  const licitacionLayerRef = useRef(null);
   const tileLayerRef = useRef(null);
 
   // Keep sidebar ref in sync
@@ -109,6 +117,12 @@ const GeoportalFonatur = () => {
     return processEventosGeoJsonData(eventosGeoJsonData, rates);
   }, [rates, ratesLoading]);
 
+  // Process Licitacion GeoJSON
+  const LICITACION_DATA = useMemo(() => {
+    if (!rates || ratesLoading) return [];
+    return processLicitacionGeoJsonData(licitacionGeoJsonData, rates);
+  }, [rates, ratesLoading]);
+
   // Update lot prices when rates change (for already loaded lots)
   const lotsWithCurrentRates = useMemo(() => {
     if (!LOTS_DATA || LOTS_DATA.length === 0 || !rates) return LOTS_DATA;
@@ -121,8 +135,9 @@ const GeoportalFonatur = () => {
       ...(activeLayers.includes('inversiones') ? lotsWithCurrentRates || [] : []),
       ...(activeLayers.includes('ventas') ? VENTAS_DATA || [] : []),
       ...(activeLayers.includes('convenciones') ? EVENTOS_DATA || [] : []),
+      ...(activeLayers.includes('licitacion') ? LICITACION_DATA || [] : []),
     ];
-  }, [lotsWithCurrentRates, VENTAS_DATA, EVENTOS_DATA, activeLayers]);
+  }, [lotsWithCurrentRates, VENTAS_DATA, EVENTOS_DATA, LICITACION_DATA, activeLayers]);
 
   // Apply filters over ALL lots
   const filteredLots = useLotFilters(allLots, activeFilter, selectedDesarrollo);
@@ -147,7 +162,13 @@ const GeoportalFonatur = () => {
 
     const normalizedClave = clave.replace(/Ø/g, '_');
 
-    if (selectedLot.source === 'ventas') {
+    if (selectedLot.source === 'licitacion') {
+      const lData = licitacionDetailsData.find(l => {
+        const lClave = l['CLAVE_GNPI'] ? l['CLAVE_GNPI'].replace(/Ø/g, '_') : '';
+        return lClave === normalizedClave;
+      });
+      return lData ? lData['Descripción de uso de suelo'] : null;
+    } else if (selectedLot.source === 'ventas') {
       const ventaData = ventasDetailsData.find(v => {
         const vClave = v.Clave ? v.Clave.replace(/Ø/g, '_') : '';
         return vClave === normalizedClave;
@@ -176,6 +197,18 @@ const GeoportalFonatur = () => {
     return ventasDetailsData.find(v => {
       const vClave = v.Clave ? v.Clave.replace(/Ø/g, '_') : '';
       return vClave === normalizedClave;
+    });
+  }, [selectedLot]);
+
+  // ===== LICITACION EXTRA DETAIL =====
+  const licitacionDetail = useMemo(() => {
+    if (selectedLot?.source !== 'licitacion') return null;
+    const clave = selectedLot?.properties?.clave || selectedLot?.properties?.CLAVE_GNPI;
+    if (!clave) return null;
+    const normalizedClave = clave.replace(/Ø/g, '_');
+    return licitacionDetailsData.find(l => {
+      const lClave = l['CLAVE_GNPI'] ? l['CLAVE_GNPI'].replace(/Ø/g, '_') : '';
+      return lClave === normalizedClave;
     });
   }, [selectedLot]);
 
@@ -485,6 +518,18 @@ const GeoportalFonatur = () => {
                   easing: 'inOutSine',
                 });
               }
+              // Licitacion layer loop — purple pulse
+              const licitacionPaths = document.querySelectorAll('.licitacion-polygon-path');
+              if (licitacionPaths.length) {
+                animate(licitacionPaths, {
+                  stroke: '#9333ea',
+                  strokeWidth: 2,
+                  duration: 2000,
+                  direction: 'alternate',
+                  loop: true,
+                  easing: 'inOutSine',
+                });
+              }
             },
           });
         }, 200);
@@ -664,6 +709,55 @@ const GeoportalFonatur = () => {
         ).addTo(map);
         eventosLayerRef.current = eventosLayer;
       }
+
+      // ===== LICITACION LAYER (morado/púrpura) =====
+      // Remove previous licitacion layer first
+      if (licitacionLayerRef.current) {
+        map.removeLayer(licitacionLayerRef.current);
+        licitacionLayerRef.current = null;
+      }
+
+      if (activeLayers.includes('licitacion') && LICITACION_DATA.length > 0) {
+        const licitacionLayer = L.geoJSON(
+          LICITACION_DATA.filter(lot => {
+            if (renderedLotIds.has(lot.id)) return false;
+            renderedLotIds.add(lot.id);
+            return true;
+          }).map(lot => ({
+            type: 'Feature',
+            geometry: lot.geometry,
+            properties: { id: lot.id, source: 'licitacion', ...lot.properties },
+          })),
+          {
+            style: feature => {
+              const isSelected = selectedLot?.id === feature.properties.id;
+              return {
+                color: isSelected ? '#ffffff' : '#9333ea',
+                weight: isSelected ? 3 : 1.5,
+                opacity: 1,
+                fillColor: isSelected ? '#9333ea' : '#7e22ce',
+                fillOpacity: isSelected ? 0.55 : 0.35,
+                className: 'lot-polygon-path licitacion-polygon-path',
+              };
+            },
+            onEachFeature: (feature, layer) => {
+              layer.on('click', () => {
+                const lot = LICITACION_DATA.find(l => l.id === feature.properties.id);
+                if (lot) {
+                  setSelectedLot(lot);
+                  setIs360Open(false);
+                  setPanoramaUrl(null);
+                }
+              });
+              layer.bindTooltip(
+                `⚖️ Licitación · Lote ${feature.properties.lote || '-'}, Mz ${feature.properties.manzana || '-'} — ${feature.properties.desarrollo || ''}`,
+                { sticky: true, direction: 'top', className: 'licitacion-tooltip' }
+              );
+            },
+          }
+        ).addTo(map);
+        licitacionLayerRef.current = licitacionLayer;
+      }
     }
   }, [
     leafletLoaded,
@@ -672,6 +766,7 @@ const GeoportalFonatur = () => {
     lotsWithCurrentRates,
     VENTAS_DATA,
     EVENTOS_DATA,
+    LICITACION_DATA,
     activeLayers,
     allLots, // Add allLots to dependencies since it's used for clustering
   ]);
@@ -793,11 +888,16 @@ const GeoportalFonatur = () => {
                 onClick={() => setActiveLayers(['convenciones'])}
                 className="w-full flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-teal-400 hover:bg-teal-50 transition-all text-left group"
               >
-                <div>
-                  <h3 className="font-bold text-slate-800 group-hover:text-teal-700">
-                    Convenciones
-                  </h3>
-                  <p className="text-xs text-slate-500">{EVENTOS_DATA.length} lotes disponibles</p>
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-teal-100/50 flex items-center justify-center text-teal-600 group-hover:bg-teal-600 group-hover:text-white transition-all shadow-sm">
+                    <MapPin size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-slate-800 group-hover:text-teal-700">
+                      Convenciones
+                    </h3>
+                    <p className="text-xs text-slate-500">{EVENTOS_DATA.length} lotes disponibles</p>
+                  </div>
                 </div>
                 <div className="w-4 h-4 rounded-full bg-teal-500 shadow-sm shadow-teal-500/30"></div>
               </button>
@@ -806,13 +906,18 @@ const GeoportalFonatur = () => {
                 onClick={() => setActiveLayers(['inversiones'])}
                 className="w-full flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-red-500 hover:bg-red-50 transition-all text-left group"
               >
-                <div>
-                  <h3 className="font-bold text-slate-800 group-hover:text-red-700">
-                    Grandes Inversiones
-                  </h3>
-                  <p className="text-xs text-slate-500">
-                    {lotsWithCurrentRates.length} lotes disponibles
-                  </p>
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-red-100/50 flex items-center justify-center text-red-600 group-hover:bg-red-600 group-hover:text-white transition-all shadow-sm">
+                    <Building size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-slate-800 group-hover:text-red-700">
+                      Grandes Inversiones
+                    </h3>
+                    <p className="text-xs text-slate-500">
+                      {lotsWithCurrentRates.length} lotes disponibles
+                    </p>
+                  </div>
                 </div>
                 <div className="w-4 h-4 rounded-full bg-red-600 shadow-sm shadow-red-600/30"></div>
               </button>
@@ -821,13 +926,36 @@ const GeoportalFonatur = () => {
                 onClick={() => setActiveLayers(['ventas'])}
                 className="w-full flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-amber-400 hover:bg-amber-50 transition-all text-left group"
               >
-                <div>
-                  <h3 className="font-bold text-slate-800 group-hover:text-amber-700">
-                    Ventas Generales
-                  </h3>
-                  <p className="text-xs text-slate-500">{VENTAS_DATA.length} lotes disponibles</p>
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-amber-100/50 flex items-center justify-center text-amber-600 group-hover:bg-amber-600 group-hover:text-white transition-all shadow-sm">
+                    <ShoppingBag size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-slate-800 group-hover:text-amber-700">
+                      Ventas Generales
+                    </h3>
+                    <p className="text-xs text-slate-500">{VENTAS_DATA.length} lotes disponibles</p>
+                  </div>
                 </div>
                 <div className="w-4 h-4 rounded-full bg-amber-500 shadow-sm shadow-amber-500/30"></div>
+              </button>
+
+              <button
+                onClick={() => setActiveLayers(['licitacion'])}
+                className="w-full flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-purple-400 hover:bg-purple-50 transition-all text-left group"
+              >
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-purple-100/50 flex items-center justify-center text-purple-600 group-hover:bg-purple-600 group-hover:text-white transition-all shadow-sm">
+                    <Gavel size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-slate-800 group-hover:text-purple-700">
+                      Licitación
+                    </h3>
+                    <p className="text-xs text-slate-500">{LICITACION_DATA.length} lotes disponibles</p>
+                  </div>
+                </div>
+                <div className="w-4 h-4 rounded-full bg-purple-500 shadow-sm shadow-purple-500/30"></div>
               </button>
             </div>
 
@@ -1116,10 +1244,10 @@ const GeoportalFonatur = () => {
                       </div>
                     </div>
 
-                    {item.source === 'ventas' && (
+                    {(item.source === 'ventas' || item.source === 'licitacion') && (
                       <div className="text-right">
                         <p className="text-[10px] text-slate-400 uppercase tracking-widest mb-0.5">
-                          {t.label_price}
+                          {item.source === 'licitacion' ? 'PRECIO DE SALIDA' : t.label_price}
                         </p>
                         <p className="font-serif-display text-xl text-[#022f2a]">
                           ${convertPrice(item.properties.precio_numeric, currency, rates)}
@@ -1400,10 +1528,10 @@ const GeoportalFonatur = () => {
                   {selectedLot.properties.superficie} m²
                 </p>
               </div>
-              {selectedLot.source === 'ventas' && (
+              {(selectedLot.source === 'ventas' || selectedLot.source === 'licitacion') && (
                 <div className="p-4 bg-slate-50/50 rounded-2xl border border-slate-100 hover:border-[#d4a855]/30 transition-colors">
                   <p className="text-[9px] text-slate-400 uppercase tracking-widest font-bold mb-1">
-                    {t.label_price}
+                    {selectedLot.source === 'licitacion' ? 'PRECIO DE SALIDA' : t.label_price}
                   </p>
                   <div className="flex items-baseline gap-1">
                     <p className="font-serif-display text-lg text-[#022f2a]">
@@ -1437,6 +1565,22 @@ const GeoportalFonatur = () => {
                       </span>
                       <span className="text-xs font-semibold text-slate-700">
                         {ventasDetail['Folio Publicación']}
+                      </span>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Licitación Folio y Clave de Uso */}
+              {selectedLot?.source === 'licitacion' && licitacionDetail && (
+                <div className="flex flex-col gap-2">
+                  {licitacionDetail['Folio de publicación'] && (
+                    <div className="flex items-center gap-2 px-4 py-2 bg-purple-50 border border-purple-100 rounded-2xl">
+                      <span className="text-[9px] font-bold uppercase tracking-widest text-purple-500">
+                        Folio de publicación
+                      </span>
+                      <span className="text-xs font-semibold text-slate-700">
+                        {licitacionDetail['Folio de publicación']}
                       </span>
                     </div>
                   )}
